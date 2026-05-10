@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Declara que el documento es HTML5 -->
+
+<html lang="es">
+<!-- lang="es" ayuda a buscadores y lectores de pantalla (idioma del contenido) -->
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Codificación UTF-8: tildes, ñ, emojis, etc. -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Importante para móvil: el ancho sigue al dispositivo -->
+
+  <title>El Salvador — Descubre sus destinos</title>
+  <!-- Texto de la pestaña del navegador -->
+
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Enlaza la hoja de estilos externa -->
+</head>
+
+<body>
+  <!-- ========== CABECERA / NAVBAR ========== -->
+  <!-- Flexbox: logo a la izquierda, enlaces a la derecha (en CSS) -->
+  <header class="navbar">
+    <a href="#" class="logo">
+  <img src="logo02.png" alt="" width="40" height="40" />
+  <span>Visita El Salvador</span>
+</a>
+    <!--<a href="#" class="logo">SV. VisitElSalvador</a> -->
+    <!-- href="#" = enlace placeholder; en un sitio real iría a la home -->
+
+    <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      ☰
+    </button>
+    <!-- Botón solo útil en móvil; JS alterna el menú (aria-* = accesibilidad) -->
+
+    <nav class="nav-links">
+      <!-- Enlaces internos (#id) bajan a secciones de la misma página -->
+      <a href="#inicio">Inicio</a>
+      <a href="#galeria">Destinos</a>
+      <a href="#info">País</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ========== HERO / BANNER ========== -->
+  <!-- Flexbox en CSS centra título, subtítulo y botón -->
+  <section id="inicio" class="hero">
+    <!-- id="inicio" es el destino del enlace "Inicio" del navbar -->
+    <div class="hero-inner">
+      <h1>El Salvador te espera</h1>
+      <p class="subtitle">Volcanes, playas y pueblos con alma en el corazón de Centroamérica.</p>
+      <a class="cta" href="#galeria">Explorar destinos</a>
+      <!-- CTA = call to action; lleva a la galería -->
+    </div>
+  </section>
+
+  <!-- ========== GALERÍA ========== -->
+  <!-- CSS Grid en .gallery-grid; al menos 6 tarjetas -->
+  <section id="galeria" class="gallery-section">
+    <h2>Destinos destacados</h2>
+    <div class="gallery-grid">
+      <!-- Cada <article class="card"> es una tarjeta (semántica: contenido autocontenido) -->
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv1/600/400" alt="Ruta de las Flores" />
+        <div class="card-body">
+          <h3>Ruta de las Flores</h3>
+          <p>Pueblos coloniales y café de altura.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv2/600/400" alt="Suchitoto" />
+        <div class="card-body"><h3>Suchitoto</h3><p>Encanto colonial junto al Lago Suchitlán.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv3/600/400" alt="El Tunco" />
+        <div class="card-body"><h3>El Tunco</h3><p>Olas, atardeceres y ambiente relajado.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv4/600/400" alt="Santa Ana" />
+        <div class="card-body"><h3>Volcán de Santa Ana</h3><p>Cráter esmeralda y vistas panorámicas.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv5/600/400" alt="Joya de Cerén" />
+        <div class="card-body"><h3>Joya de Cerén</h3><p>Pompeya de América, Patrimonio UNESCO.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/sv6/600/400" alt="Costa del Sol" />
+        <div class="card-body"><h3>Costa del Sol</h3><p>Playas soleadas y deportes acuáticos.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== INFORMACIÓN DEL PAÍS ========== -->
+  <!-- Flexbox + flex-wrap en CSS para que en móvil se apilen las columnas -->
+  <section id="info" class="info-section">
+    <h2>Sobre El Salvador</h2>
+    <div class="info-columns">
+      <div class="info-item"><strong>Capital</strong><span>San Salvador</span></div>
+      <div class="info-item"><strong>Idioma</strong><span>Español</span></div>
+      <div class="info-item"><strong>Moneda</strong><span>Dólar estadounidense (USD)</span></div>
+      <div class="info-item"><strong>Clima</strong><span>Tropical; mejor época nov–abr</span></div>
+    </div>
+  </section>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer id="contacto" class="footer">
+    <!-- id="contacto" enlaza con el ítem Contacto del menú -->
+    <p>© 2026 VisitElSalvador — Proyecto-Educativo-*KODIGO* </p>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="modulo4:hola@ejemplo.sv">Correo</a>
+      <!-- mailto: abre el cliente de correo con destinatario sugerido -->
+    </div>
+  </footer>
+
+  <!-- script al final del body: el DOM ya está cargado cuando se ejecuta -->
+  <script src="script.js"></script>
+</body>
+</html>
