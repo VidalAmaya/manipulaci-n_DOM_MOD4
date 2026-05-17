@@ -39,6 +39,7 @@
       <a href="#inicio">Inicio</a>
       <a href="#galeria">Destinos</a>
       <a href="#info">País</a>
+      <a href="#reserva">Reservar</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
@@ -103,10 +104,80 @@
     </div>
   </section>
 
+  <!-- ========== RESERVA Y SATISFACCIÓN ========== -->
+  <section id="reserva" class="reservation-section" aria-labelledby="reserva-titulo">
+    <h2 id="reserva-titulo">Reserva tu visita</h2>
+    <p class="section-intro">Elige un destino, indica la fecha y comparte tu experiencia o expectativas.</p>
+
+    <form id="reserva-form" class="reservation-form" novalidate>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="80" />
+          <span class="field-error" id="error-nombre" role="alert"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" autocomplete="email" required />
+          <span class="field-error" id="error-correo" role="alert"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Ej. 7123-4567" />
+          <span class="field-error" id="error-telefono" role="alert"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="destino">Destino turístico</label>
+          <select id="destino" name="destino" required>
+            <option value="">Selecciona un lugar</option>
+            <option value="ruta-flores">Ruta de las Flores</option>
+            <option value="suchitoto">Suchitoto</option>
+            <option value="el-tunco">El Tunco</option>
+            <option value="volcan-santa-ana">Volcán de Santa Ana</option>
+            <option value="joya-ceren">Joya de Cerén</option>
+            <option value="costa-sol">Costa del Sol</option>
+          </select>
+          <span class="field-error" id="error-destino" role="alert"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="fecha">Fecha de visita</label>
+          <input type="date" id="fecha" name="fecha" required />
+          <span class="field-error" id="error-fecha" role="alert"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="personas">Número de personas</label>
+          <input type="number" id="personas" name="personas" min="1" max="30" value="1" required />
+          <span class="field-error" id="error-personas" role="alert"></span>
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="satisfaccion">Mensaje de satisfacción</label>
+          <textarea id="satisfaccion" name="satisfaccion" rows="4" maxlength="500"
+            placeholder="Cuéntanos qué esperas del viaje o cómo fue tu experiencia (mín. 10 caracteres)."></textarea>
+          <span class="char-count" id="char-count" aria-live="polite">0 / 500</span>
+          <span class="field-error" id="error-satisfaccion" role="alert"></span>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit">Enviar reserva</button>
+    </form>
+
+    <div id="form-success" class="form-success" hidden tabindex="-1">
+      <h3>¡Reserva registrada!</h3>
+      <p id="success-summary"></p>
+      <button type="button" class="btn-secondary" id="btn-nueva-reserva">Hacer otra reserva</button>
+    </div>
+  </section>
+
   <!-- ========== PIE DE PÁGINA ========== -->
   <footer id="contacto" class="footer">
     <!-- id="contacto" enlaza con el ítem Contacto del menú -->
-    <p>© 2026 VisitElSalvador — Proyecto-Educativo-*KODIGO* </p>
+    <p>© 2026 ##VisitElSalvador — Proyecto-Educativo-*KODIGO-2026* </p>
     <div class="footer-links">
       <a href="#">Instagram</a>
       <a href="#">Facebook</a>
